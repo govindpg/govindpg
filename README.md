@@ -1,10 +1,10 @@
 # Hi, I'm Govind 👋
 
 Software developer at **LogicInFeel**, based in Adoor, Kerala.
-I build web apps, mostly with JavaScript and Python.
+I build web apps, mostly with JavaScript and Angular.
 
 ### Tech I use
-`JavaScript` `TypeScript` `Python` `HTML` `CSS` `Bootstrap` `Tailwind CSS`
+`JavaScript` `TypeScript` `Angular` `HTML` `CSS` `Bootstrap` `Tailwind CSS`
 
 ### Selected projects
 - [Claude Usage Finder](https://github.com/govindpg/Claude-usage-finder-extension): extension for checking Claude usage
